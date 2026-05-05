@@ -6,20 +6,17 @@ This guide will help you install the plugin on Windows and macOS.
 ---
 
 # 📦 Package Contents
-
-
 bft-echo-effect_v1.0.zip
-
+```
+bft-echo-effect_v1.0.zip
 ├── Windows/
 │ └── bft-echo-effect.vst3
-│
 ├── macOS/
 │ ├── bft-echo-effect.vst3
 │ └── bft-echo-effect.component (Optional - AU format)
-│
 ├── README.md
-├── LICENSE.txt
-
+└── LICENSE.txt
+```
 
 ---
 
@@ -53,7 +50,7 @@ C:\Program Files\Common Files\VST3
 
 ## Step 3: Open your DAW
 
-- Restart your DAW (FL Studio, Ableton Live, Reaper, etc.)  
+- Restart your DAW (FL Studio, Ableton Live, Reaper, Wavelink3.0, Audacity, DaVinci etc.)  
 - Rescan plugins if necessary  
 
 ---
@@ -104,7 +101,7 @@ Paste into:
 
 ## Step 3: Open your DAW
 
-- Restart your DAW (Logic Pro, Ableton Live, etc.)  
+- Restart your DAW (FL Studio, Ableton Live, Reaper, Wavelink3.0, Audacity, DaVinci etc.)  
 - Plugin should appear automatically  
 
 ---
@@ -128,7 +125,7 @@ Paste into:
 # 💬 Support
 
 If you run into any issues, please contact:  
-👉 your-email@example.com  
+👉 bftgaming4u@hotmail.com  
 
 ---
 
